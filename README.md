@@ -256,7 +256,5 @@ verificá la sintaxis en la versión instalada antes de cambiarla.
 Ver también: [docs/arquitectura-y-decisiones.md](docs/arquitectura-y-decisiones.md)
 y [docs/seguridad-y-sanitizacion.md](docs/seguridad-y-sanitizacion.md).
 
-## Licencia
-
-MIT — ver [LICENSE](LICENSE). Este material describe un procedimiento de
-configuración; el servidor MCP y LinkedIn se rigen por sus propios términos.
+Este material describe un procedimiento de configuración; el servidor MCP y
+LinkedIn se rigen por sus propios términos.
