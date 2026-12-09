@@ -1,0 +1,31 @@
+{
+  // Ejemplo para ~/.config/opencode/opencode.jsonc (OpenCode v2.4.3)
+  // Pegar tal cual cambia solo el nombre de la variable de entorno de GitHub.
+  // NUNCA reemplazar {env:...} por el valor real del token en archivos versionados.
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      // Servidor remoto ya existente: se conserva intacto.
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp/",
+        "oauth": false,
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_PERSONAL_ACCESS_TOKEN}"
+        }
+      },
+      // LinkedIn: servidor local por stdio.
+      // - "protocol" es requerido por OpenCode v2.4.3 para este servidor.
+      // - LINKEDIN_HEADLESS=0 mantiene visible la ventana del primer login.
+      // - Sin usuario, contrasena, cookies ni tokens de LinkedIn en este archivo.
+      "linkedin": {
+        "type": "local",
+        "command": ["uvx", "mcp-server-linkedin@latest"],
+        "protocol": "2026-07-28",
+        "environment": {
+          "LINKEDIN_HEADLESS": "0"
+        }
+      }
+    }
+  }
+}

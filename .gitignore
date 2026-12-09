@@ -1,0 +1,22 @@
+# Sesión y perfiles de navegador (equivalentes a credenciales)
+.linkedin-mcp/
+**/.linkedin-mcp/
+
+# Configuración real de OpenCode (los ejemplos versionados van en docs/*.example.jsonc)
+opencode.json
+opencode.jsonc
+.config/
+
+# Secretos y entorno
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Navegadores / caches
+.cache/
+node_modules/
+
+# Sistema
+.DS_Store
